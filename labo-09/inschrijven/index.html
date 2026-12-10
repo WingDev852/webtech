@@ -1,30 +1,63 @@
 <!doctype html>
 <html lang="nl">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Labo 9 - Maaklab Linkeroever: inschrijven</title>
-  <link rel="stylesheet" href="css/reset.css">
-  <link rel="stylesheet" href="css/fonts.css">
-  <link rel="stylesheet" href="css/stijl.css">
-</head>
-<body>
-  <!-- This time the stylesheet is locked: do not change css/stijl.css. You write the form, in this file,
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Labo 9 - Maaklab Linkeroever: inschrijven</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/stijl.css" />
+  </head>
+  <body>
+    <!-- This time the stylesheet is locked: do not change css/stijl.css. You write the form, in this file,
        in the place marked below. The assignment lists every field; the screenshot shows the result.
        The stylesheet expects: each label with its control in a div with the class "veld"; each radio button
        or checkbox with its label in a div with the class "keuze" (the input first, then the label);
        a hint under a field in a p with the class "hint". -->
-  <header class="kop">
-    <p class="naam">Maaklab Linkeroever</p>
-  </header>
-  <main>
-    <h1>Schrijf je in voor een workshop</h1>
-    <p class="lead">Vul het formulier in. Je krijgt binnen de twee werkdagen een bevestiging.</p>
+    <header class="kop">
+      <p class="naam">Maaklab Linkeroever</p>
+    </header>
+    <main>
+      <h1>Schrijf je in voor een workshop</h1>
+      <p class="lead">
+        Vul het formulier in. Je krijgt binnen de twee werkdagen een
+        bevestiging.
+      </p>
+      <form action="bedankt.html">
+        <fieldset>
+          <legend>Wie ben je?</legend>
+          <div class="veld">
+            <label for="naam">Naam</label>
+            <input type="text" name="" id="naam"  required minlength="2" autocomplete="name"/>
+          </div>
 
-    <!-- your form goes here -->
-  </main>
-  <footer>
-    <p>Maaklab Linkeroever · Blancefloerlaan, Antwerpen · open op woensdag en zaterdag</p>
-  </footer>
-</body>
+          <div class="veld">
+            <label for="email">E-mailadres</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+
+          <div class="veld">
+            <label for="telefoon">Telefoon</label>
+            <input type="tel" id="telefoon">
+            <p class="hint">Niet verplicht. Alleen als we je dringend moeten bereiken.</p>
+          </div>
+
+          <div class="veld">
+            <label for="">Postcode</label>
+            <input type="text" id="postcode" inputmode="numeric"
+            pattern="[1-9][0-9]{3}" title="Vier cijfers, bijvoorbeeld 20250" autocomplete="postal-code">
+          </div>
+        </fieldset>
+
+        <button type="submit">Schrijf je in</button>
+      </form>
+      <!-- your form goes here -->
+    </main>
+    <footer>
+      <p>
+        Maaklab Linkeroever · Blancefloerlaan, Antwerpen · open op woensdag en
+        zaterdag
+      </p>
+    </footer>
+  </body>
 </html>

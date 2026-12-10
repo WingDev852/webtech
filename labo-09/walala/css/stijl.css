@@ -2,7 +2,80 @@
 
 /* === tokens: seven colours and the thickness of the black line === */
 :root {
+--zwart: hsl(0 0% 0%);
+--rood: hsl(4 82% 61%);
+--creme: hsl(38 35% 94%);
+--geel: hsl(55 89% 63%);
+--groen: hsl(176 19% 58%);
+--roze: hsl(8 41% 76%);
+--blauw: hsl(219 38% 40%);
 
+--lijn: 1rem;
+}
+
+.doek{
+    display: grid;
+    min-height: 100svh;
+    grid-template-columns: 3.5rem 3.5rem 8rem 1fr;
+}
+
+.blokjes{
+    background-image: repeating-linear-gradient(var(--rood)0 2.25rem, var(--zwart)2.25rem 3.25rem);
+}
+
+.strepen{
+    background-image: repeating-linear-gradient(135deg,var(--creme) 0 2.25rem, var(--zwart)2.25rem 3.25rem);
+}
+
+.geel{
+    background-color: var(--geel);
+}
+
+.paneel{
+    display: grid;
+    grid-template-columns: 6rem 3rem 1fr;
+    grid-template-rows: 6.5rem 5rem 13.5rem 1fr;
+}
+
+.boven{
+    background-color: var(--groen);
+    grid-column: 1/-1;
+    width: 100%;
+}
+
+.snippers{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--roze);
+    grid-column: 1/-1;
+    width: 100%;
+}
+
+.snippers span{
+    display: block;
+    background-color: var(--zwart);
+    height: 2rem;
+    width: 0.75rem;
+
+}
+
+.rood{
+    background-color: var(--rood);
+}
+
+.blauw{
+    background-color: var(--blauw);
+}
+
+.snippers span:nth-child(1){
+transform: rotate(30deg);
+}
+.snippers span:nth-child(3){
+transform: rotate(-45deg);
+}
+.snippers span:nth-child(6){
+transform: rotate(30deg);
 }
 
 /* === the canvas in the middle of the window (4.7); the lines are its padding and its gap === */
