@@ -4,6 +4,10 @@
 //     "Bart van der Leck", "Gerrit Rietveld" en "Georges Vantongerloo".
 //     Toon elk element met for...of.
 
+const deStijl = ["Theo van Doesburg", "Pier Mondriaan", "Bart van der Leck","Gerrit Rietveld", "Georges Vantongerloo"] 
+for (let i of deStijl){
+    console.log(i)
+}
 
 // 5.2 Maak een array kunstenaars met "Pablo Picasso", "Amedeo Modigliani" en
 //     "Edouard Manet". Doe daarna, elk in een eigen statement:
@@ -14,9 +18,20 @@
 //     Toon het resultaat als één string, met een komma en een spatie tussen de namen.
 
 
+const kunstenaars =["Pablo Picasso","Amedeo Modigliani", "Edouard Manet"];
+kunstenaars.push("Claude Monet");
+kunstenaars.splice(0,1);
+kunstenaars.pop(1,1);
+kunstenaars.push("Edgar Degas")
+
+console.log(kunstenaars)
+
+
+
 // 5.3 Maak een lege array kwadraten. Voeg met een lus de kwadraten van 1 tot en
 //     met 20 toe (1, 4, 9, ...). Bereken daarna met een tweede lus de som.
 //     Toon: 20 kwadraten, samen ...
+
 
 
 // 5.4 Een array kan arrays bevatten.
